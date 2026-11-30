@@ -6,7 +6,7 @@
 
 **Correcciones registradas:** en S3 las fotos de la LMS022M están cruzadas — la suspensión (varilla con resorte) es el **12238000009981** («SET DE 4 PZA DE RESORTES DE MOTOR» en Oracle) y la banda Poli V es el **12638000000108**; en estas tablas y en Drive ya están en su lugar. La **bomba del dispensador DISX30 (117800034) sigue sin foto en ningún lado**: si Ernesto la fotografía, se registra como su foto oficial. Al validar un número marcado como sustituido, se da el actualizado (ver el concentrado de garantías 2026 en la base local).
 
-**Total: 988 registros · 713 números de parte únicos (711 del MASTERDATA + agregados manuales) · 12 familias**
+**Total: 988 registros · 713 números de parte únicos (711 del tienda en linea + agregados manuales) · 12 familias**
 
 ## Lavadora automatica (454 registros)
 
