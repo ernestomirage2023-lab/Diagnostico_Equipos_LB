@@ -1,12 +1,14 @@
 # Refacciones de línea blanca (LB) — Mirage
 
+Base de refacciones de línea blanca (organización LB) de Ernesto, actualizada el 2026-11-13.
+
 **Las fotos viven en el Drive de Ernesto (consolidación del 2026-11-24):** los enlaces «ver foto» de estas tablas apuntan a las carpetas de Drive **Refacciones LB** (198 fotos: las que se bajaron de S3 y las fotos de campo de Ernesto), **Refacciones Tienda Mirage** (61 fotos del cruce con tiendamirage.mx) y **LMS-M** (3 fotos). **Al entregar una foto, muéstrala como imagen en la conversación, no solo como enlace** (regla de Ernesto, 2026-11-24): el enlace de la tabla es la fuente para obtenerla, no la respuesta. En total hay **262 fotos** con copia en Drive; los enlaces de S3 quedan solo como procedencia (sobreviven 2 enlaces S3 sin copia en Drive). 13 piezas traen foto registrada en la tabla original pero la foto no existe en S3 (error 403), casi todas de dispensadores MDD10 — varias de esas (serie MDD10CB) ya tienen foto gracias al cruce con la Tienda Mirage.
 
 **Fuentes de las fotos:** S3 (origen), fotos de campo de Ernesto (válvula 02090300541, seguro de tapa LMS 17438000007323/17438000001581, resorte de motor 12238000000046) y el cruce con el catálogo de Refacciones de Tienda Mirage del 2026-11-24 (641 referencias; llenó la foto de 48 números que no tenían, entre ellos la bomba de lavadora 11001011000071 y los motores actualizados 11002012032415/11002012032417).
 
 **Correcciones registradas:** en S3 las fotos de la LMS022M están cruzadas — la suspensión (varilla con resorte) es el **12238000009981** («SET DE 4 PZA DE RESORTES DE MOTOR» en Oracle) y la banda Poli V es el **12638000000108**; en estas tablas y en Drive ya están en su lugar. La **bomba del dispensador DISX30 (117800034) sigue sin foto en ningún lado**: si Ernesto la fotografía, se registra como su foto oficial. Al validar un número marcado como sustituido, se da el actualizado (ver el concentrado de garantías 2026 en la base local).
 
-**Total: 988 registros · 713 números de parte únicos (711 del tienda en linea + agregados manuales) · 12 familias**
+**Total: 988 registros · 713 números de parte únicos (711 originales + agregados manuales) · 12 familias**
 
 ## Lavadora automatica (454 registros)
 

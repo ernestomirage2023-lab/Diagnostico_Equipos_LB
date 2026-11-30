@@ -1,6 +1,6 @@
 # Diagrama explosivo — MDT10BB (Dispensador DISX05)
 
-Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca (MASTERDATA).
+Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca.
 
 - Hoja sencilla: el dibujo no trae números de posición; la tabla lista 6 piezas con códigos MDT10BB-0X.
 - La **tarjeta principal (MDT10BB-04)** es uno de los códigos cuya foto registrada en S3 **no existe en el servidor** (error 403 al construir la base).
@@ -14,4 +14,4 @@ Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza
 | 05 | Llave de agua fría, disx 05 | MDT10BB-05 | Sí — sin foto en S3 (MDT10BB) |
 | 06 | Llave de agua caliente, disx 05 | MDT10BB-06 | Sí — sin foto en S3 (MDT10BB) |
 
-**Resumen del cruce:** 6 renglones de piezas; 6 números aparecen en el MASTERDATA y 0 tienen foto en la base.
+**Resumen del cruce:** 6 renglones de piezas; 6 números aparecen en la base de refacciones y 0 tienen foto en la base.

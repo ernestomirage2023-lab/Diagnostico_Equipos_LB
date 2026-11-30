@@ -1,6 +1,6 @@
 # Diagrama explosivo — SMG022D (Secadora digital a gas)
 
-Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca (MASTERDATA).
+Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca.
 
 - Secadora de gas: trae quemador (7.5), conjunto de válvula de gas (7.8), aguja de encendido (7.6) e interruptor de llama (7.11), con tres termostatos (5.2, 7.2 y 7.3).
 
@@ -31,4 +31,4 @@ Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza
 | 7.11 | Interruptor de llama | 17438200000160 | Sí — sin foto en S3 (SMG022D) |
 | 19.3 | Panel de control | 12138200001681 | Sí — sin foto en S3 (SMG022D) |
 
-**Resumen del cruce:** 24 renglones de piezas; 24 números aparecen en el MASTERDATA y 3 tienen foto en la base.
+**Resumen del cruce:** 24 renglones de piezas; 24 números aparecen en la base de refacciones y 3 tienen foto en la base.

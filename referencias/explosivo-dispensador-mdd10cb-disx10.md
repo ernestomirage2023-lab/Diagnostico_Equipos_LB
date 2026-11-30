@@ -1,6 +1,6 @@
 # Diagrama explosivo — MDD10CB (Dispensador DISX10)
 
-Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca (MASTERDATA).
+Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca.
 
 - El **termostato es la posición 10 (MDD10CB-10)**.
 - Varios códigos de esta hoja (MDD10CB-10, -24, -25 y -27) son de los que tienen foto registrada en S3 pero **el archivo no existe en el servidor** (error 403 al construir la base).
@@ -24,4 +24,4 @@ Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza
 | 29 | Goma de base | MDD10CB-29 | Sí — con foto (MDD10CB) |
 | 30 | Válvula drenaje | MDD10CB-30 | Sí — sin foto en S3 (MDD10CB) |
 
-**Resumen del cruce:** 16 renglones de piezas; 16 números aparecen en el MASTERDATA y 3 tienen foto en la base.
+**Resumen del cruce:** 16 renglones de piezas; 16 números aparecen en la base de refacciones y 3 tienen foto en la base.

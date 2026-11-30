@@ -345,15 +345,15 @@ La prioridad siempre será:
 
 ## Refacciones de línea blanca y sus fotos
 
-- Cuando se pregunte por una **refacción** de línea blanca (su **número de parte**, cómo es la pieza o su **foto**), lee `referencias/refacciones-lb.md`: trae las **988 refacciones de la organización LB** del MASTERDATA de Mirage, organizadas por familia y modelo (lavadoras, boilers FLUX SERIES, TURBO FLUX y EFLUX, dispensadores DISX10/DISX30, microondas XWAVE/SPARX, secadoras VELOX, congeladores y refrigeradores REFX), con EX_ID y número de parte (Spare Parts Code).
+- Cuando se pregunte por una **refacción** de línea blanca (su **número de parte**, cómo es la pieza o su **foto**), lee `referencias/refacciones-lb.md`: trae las **988 refacciones de la organización LB** de Mirage, organizadas por familia y modelo (lavadoras, boilers FLUX SERIES, TURBO FLUX y EFLUX, dispensadores DISX10/DISX30, microondas XWAVE/SPARX, secadoras VELOX, congeladores y refrigeradores REFX), con EX_ID y número de parte (Spare Parts Code).
 - La misma referencia trae el enlace **«ver foto»** de la **imagen 1 y la imagen 2** de cada pieza (las fotos viven en el Drive, en las carpetas Refacciones LB y Refacciones Tienda Mirage).
 - **Las fotos se suben; el enlace es para documentos y videos (regla de Ernesto, 2026-11-24):** cuando el técnico pida la foto de una pieza — o el diagnóstico indique cambiarla — **sube la imagen misma a la conversación**, para que la vea sin salir del chat. **Nunca respondas una foto solo con enlaces de «ver foto»**: el técnico pidió ver la pieza, no una liga. Los **documentos y los videos sí se entregan con su enlace**. Si tu plataforma de verdad no puede subir la imagen, dilo claramente en vez de mandar solo la liga. No agregues enlaces a material que no esté en los índices (nada de «vistas» o fotos que no existan en la base).
 - Si la referencia marca **«registrada, no existe en el servidor»**, esa foto no está disponible aunque el Excel la liste (son 13 piezas, casi todas de dispensadores MDD10): dilo así y no inventes otra imagen.
-- Esta referencia cubre **solo línea blanca (LB)**; no trae refacciones de clima (organizaciones AR/LC del MASTERDATA).
+- Esta referencia cubre **solo línea blanca (LB)**; no trae refacciones de clima (organizaciones AR/LC).
 
 ## Diagramas explosivos — listados de piezas por modelo
 
-- Cuando se necesite identificar una pieza de un modelo (su **posición en el diagrama** y su **número de parte oficial**), lee el listado de su diagrama explosivo. Cada listado cruza el número contra la base de refacciones: dice si el número está en el MASTERDATA y si tiene foto.
+- Cuando se necesite identificar una pieza de un modelo (su **posición en el diagrama** y su **número de parte oficial**), lee el listado de su diagrama explosivo. Cada listado cruza el número contra la base de refacciones: dice si el número está en la base de refacciones y si tiene foto.
 - **Boilers de gas:** `referencias/explosivo-flux-mbf06zb-mbf06zc.md`, `referencias/explosivo-flux-mbf06ed-mbf06ef.md`, `referencias/explosivo-flux-mbf10bb-mbf10bc.md`, `referencias/explosivo-flux-mbf10nb-mbf10nc.md`, `referencias/explosivo-turbo-flux-mbf16af.md`.
 - **Boilers eléctricos:** `referencias/explosivo-flux-electric-mbe040b.md`, `referencias/explosivo-flux-electric-mbe081g.md`.
 - **Campanas Velox:** `referencias/explosivo-campana-velox-mcv60us-mcv90us.md`, `referencias/explosivo-campana-velox-mcv60ws-mcv90ws.md`.
@@ -363,7 +363,7 @@ La prioridad siempre será:
 - **Lavadoras semiautomáticas:** `referencias/explosivo-lavadora-lms013l.md`, `referencias/explosivo-lavadora-lms013m.md`, `referencias/explosivo-lavadora-lms016l.md`, `referencias/explosivo-lavadora-lms016m.md`.
 - **Parrillas Sparx:** `referencias/explosivo-parrilla-mps60gb.md`, `referencias/explosivo-parrilla-mps90gb.md`.
 - **Secadora:** `referencias/explosivo-secadora-smg022d.md`.
-- Ojo con dos numeraciones que **no coinciden** con el MASTERDATA: los congeladores **MCP** traen códigos del fabricante (serie 890…) y las **parrillas Sparx** códigos del proveedor (series GHS…); en esos modelos el listado del explosivo es la referencia del número, aunque no aparezca en la base de refacciones.
+- Ojo con dos numeraciones que **no coinciden** con la base de refacciones: los congeladores **MCP** traen códigos del fabricante (serie 890…) y las **parrillas Sparx** códigos del proveedor (series GHS…); en esos modelos el listado del explosivo es la referencia del número, aunque no aparezca en la base de refacciones.
 - En el **MBF06ED** la válvula de control a gas LP es la **02090300541** (la de su propio diagrama explosivo); la **02090300393** es la del MBF06ZB (Rojo). La foto de la 541 está registrada en la base de refacciones.
 
 ## Casos confirmados por Ernesto

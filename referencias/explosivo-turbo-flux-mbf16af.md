@@ -1,6 +1,6 @@
 # Diagrama explosivo — MBF16AF (Turbo Flux Series, gas)
 
-Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca (MASTERDATA).
+Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca.
 
 - La tabla de este diagrama viene **en inglés** en el documento; se transcribe tal cual.
 - El **CONTROLLER (posición 19) es el N.º 02040100184**: coincide con la etiqueta **2040100184** del arnés del módulo de ignición en las fotos de campo del módulo.
@@ -8,7 +8,7 @@ Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza
 
 | No. | Descripción | No. Parte | En la base de refacciones |
 |---|---|---|---|
-| 1 | FRONT PANEL | 02010100701002 | No aparece en el MASTERDATA |
+| 1 | FRONT PANEL | 02010100701002 | No aparece en la base de refacciones |
 | 2 | IGNITION PIN | 02040400015 | Sí — con foto (MBF16AF) |
 | 3 | SENSOR PIN | 02040400008 | Sí — con foto (MBF16AF) |
 | 4 | HEAT EXCHANGER | 02100100149 | Sí — sin foto en S3 (MBF16AF) |
@@ -31,4 +31,4 @@ Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza
 | 21 | CONTROLLER HEAT INSULATION SHEET | 02010300037 | Sí — sin foto en S3 (MBF16AF) |
 | 22 | FAN | 02040300077 | Sí — sin foto en S3 (MBF16AF) |
 
-**Resumen del cruce:** 22 renglones de piezas; 21 números aparecen en el MASTERDATA y 5 tienen foto en la base.
+**Resumen del cruce:** 22 renglones de piezas; 21 números aparecen en la base de refacciones y 5 tienen foto en la base.

@@ -1,6 +1,6 @@
 # Diagrama explosivo — MBF06ZB / MBF06ZC (Flux Series Rojo, 6 L, gas)
 
-Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca (MASTERDATA).
+Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca.
 
 - La **válvula de control a gas GLP de este modelo es la 02090300393**. El MBF06ED (Blanco) usa otra: la **02090300541** (regla corregida por Ernesto el 2026-11-18; la equivalencia anterior ya no aplica).
 
@@ -12,9 +12,9 @@ Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza
 | 4 | PANTALLA LCD | 02040600092 | Sí — con foto (MBF06ZB, MBF06ZC) |
 | 5 | PERILLA DE AJUSTE DE GAS / AGUA | 02020100046 | Sí — con foto (MBF06ZB, MBF06ZC) |
 | 6 | VÁLVULA DE CONTROL A GAS (GLP) | 02090300393 | Sí — con foto (MBF06ZB) |
-| 6 | VÁLVULA DE CONTROL A GAS (GN) | 02090300394 | No aparece en el MASTERDATA |
+| 6 | VÁLVULA DE CONTROL A GAS (GN) | 02090300394 | No aparece en la base de refacciones |
 | 7 | QUEMADOR (GLP) | 02070100362 | Sí — con foto (MBF06ZB) |
-| 7 | QUEMADOR (GN) | 02070100363 | No aparece en el MASTERDATA |
+| 7 | QUEMADOR (GN) | 02070100363 | No aparece en la base de refacciones |
 | 8 | PLACA DE FIJACIÓN | 02010400002 | Sí — sin foto en S3 (MBF06ZB) |
 | 9 | SWITCH ENCENDIDO | 02040100187 | Sí — con foto (MBF06ZB) |
 | 10 | SOPORTE PARA SWITCH ENCENDIDO | 02010200001 | Sí — sin foto en S3 (MBF06ZB) |
@@ -27,4 +27,4 @@ Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza
 | 17 | TERMOSTATO | 02040200001 | Sí — con foto (MBF06ZB, MBF16AF) |
 | 18 | PANEL FRONTAL | 0201010066611 | Sí — sin foto en S3 (MBF06ZB) |
 
-**Resumen del cruce:** 20 renglones de piezas; 18 números aparecen en el MASTERDATA y 11 tienen foto en la base.
+**Resumen del cruce:** 20 renglones de piezas; 18 números aparecen en la base de refacciones y 11 tienen foto en la base.

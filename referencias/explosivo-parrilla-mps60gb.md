@@ -1,8 +1,8 @@
 # Diagrama explosivo — MPS60GB (Parrilla Sparx S)
 
-Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca (MASTERDATA).
+Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca.
 
-- Documento de **2 páginas**. Los códigos son del proveedor de la parrilla (series GHS604B-L-…, 13xxxx-x, 14xxxx, 20xxxx), distintos de los códigos Oracle del MASTERDATA.
+- Documento de **2 páginas**. Los códigos son del proveedor de la parrilla (series GHS604B-L-…, 13xxxx-x, 14xxxx, 20xxxx), distintos de los códigos Oracle de la base de refacciones.
 - «Dispositivo implusive» viene escrito así en el documento. El **soporte de sartén (37) trae código GHS915C-L-15-1** (de la serie de la parrilla de 90) en esta hoja del modelo de 60, tal como viene impreso.
 
 | No. | Descripción | No. Parte | En la base de refacciones |
@@ -42,4 +42,4 @@ Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza
 | 40 | Pin de fijación del soporte de la bandeja | 27003-L | Sí — sin foto en S3 (MPS60GB) |
 | 46 | Caja eléctrica | 240001 | Sí — sin foto en S3 (MPS60GB, MPS90GB) |
 
-**Resumen del cruce:** 34 renglones de piezas; 34 números aparecen en el MASTERDATA y 0 tienen foto en la base.
+**Resumen del cruce:** 34 renglones de piezas; 34 números aparecen en la base de refacciones y 0 tienen foto en la base.

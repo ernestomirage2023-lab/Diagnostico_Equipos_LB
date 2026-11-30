@@ -1,6 +1,6 @@
 # Diagrama explosivo — MCV60US / MCV90US (Campana Velox)
 
-Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca (MASTERDATA).
+Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca.
 
 - La tabla del documento es **parcial**: lista solo las piezas de servicio principales, no todos los números del dibujo.
 
@@ -17,8 +17,8 @@ Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza
 | 22 | Motor izquierdo | 09040100138 | Sí — sin foto en S3 (MCV60US, MCV90US) |
 | 23 | Motor derecho | 09040100267 | Sí — sin foto en S3 (MCV60US, MCV90US) |
 | 25 | Difusor de luz | 09020400077 | Sí — sin foto en S3 (MCV60US, MCV90US) |
-| 26 | Control del interruptor | 09040300062 | No aparece en el MASTERDATA |
-| 27 | Control del interruptor | 09020300138 | No aparece en el MASTERDATA |
+| 26 | Control del interruptor | 09040300062 | No aparece en la base de refacciones |
+| 27 | Control del interruptor | 09020300138 | No aparece en la base de refacciones |
 | 28 | Filtro de carbón vegetal | 09070400084 | Sí — sin foto en S3 (MCV60US, MCV90US) |
 
-**Resumen del cruce:** 14 renglones de piezas; 12 números aparecen en el MASTERDATA y 0 tienen foto en la base.
+**Resumen del cruce:** 14 renglones de piezas; 12 números aparecen en la base de refacciones y 0 tienen foto en la base.
