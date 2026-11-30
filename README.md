@@ -1,5 +1,7 @@
 # CSAM IA — Diagnóstico de Línea Blanca Mirage
 
+**Creado por el Ingeniero Ernesto Acosta, Ingeniero Especialista de Línea Blanca Mirage.**
+
 Skill de diagnóstico técnico para el equipo de los **Centros de Servicio Autorizados Mirage (CSAM)**. El técnico pregunta por un equipo, un código de error o un síntoma, y su asistente lo guía paso a paso con el boletín, el manual, el diagrama eléctrico, el video y la foto de la pieza que correspondan — sin tener que preguntar caso por caso.
 
 ## Cómo está organizado el sistema
