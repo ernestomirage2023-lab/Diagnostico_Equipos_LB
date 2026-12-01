@@ -169,6 +169,7 @@ Guía basada en el calentador de paso de **gas LP, 1 servicio, 5–6 L/min**.
 - Equivalencias: **11 pulgadas de columna de agua** y **6.36 oz/pulg²** *(confirmado por conversión el 2026-11-12: 2.74 kPa = 11.0 pulg. de columna de agua = 6.36 oz/pulg², exacto)*.
 - **Presión estática** (circuito cerrado, sin consumo) puede verse buena, pero **al encender el equipo la presión puede caer**. Si además otro aparato consume gas (por ejemplo la estufa), la presión baja más y la flama se puede apagar.
 - Verificar con un **manómetro**: con el equipo apagado la presión se mantiene, al encender baja y al apagar sube de nuevo. Si cae demasiado al operar, hay un problema de suministro.
+- **Evidencia de campo (Ernesto, 2026-12-01):** dos videos de un Flux Rojo que **enciende pero no calienta** por presión baja de gas — el quemador prende con la flama débil, sin levantar (carpeta Boiler Flux Rojo en Drive, ver `indice-drive.md`).
 
 ### 3.5 El agua sale demasiado caliente
 
