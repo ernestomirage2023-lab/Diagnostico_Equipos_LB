@@ -3,7 +3,6 @@
 Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza cada número de parte contra la base de refacciones de línea blanca.
 
 - La **válvula de control a gas GLP de este modelo es la 02090300393**. El MBF06ED (Blanco) usa otra: la **02090300541** (regla corregida por Ernesto el 2026-11-18; la equivalencia anterior ya no aplica).
-- **Sensor de temperatura:** además del **02040400006** de este diagrama (posición 13), el Flux Rojo usa el **02040400027** (confirmado por Ernesto el 2026-12-01; en el catálogo interno aparece mal capturado como «Flux 6 Blanco / MBF06EC», pero es del Rojo).
 - **Alimentación Tipo C (aplica a Flux Blanco y Rojo): convertidor 02630000145 y entrada de alimentación 02630000149** (confirmado por Ernesto el 2026-12-01; no vienen en este diagrama).
 
 | No. | Descripción | No. Parte | En la base de refacciones |

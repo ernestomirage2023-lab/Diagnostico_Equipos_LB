@@ -1095,7 +1095,7 @@ Base de refacciones de línea blanca (organización LB) de Ernesto, actualizada 
 | 33 | 312031000006 | Q/WT033 | — | — |
 | 34 | 312031000006 | Q/WT046B | — | — |
 
-## FLUX SERIES (29 registros)
+## FLUX SERIES (28 registros)
 
 ### MBF06ZB
 
@@ -1119,7 +1119,6 @@ Base de refacciones de línea blanca (organización LB) de Ernesto, actualizada 
 | 16 | 0211010000208 | Exhaust Gas Collector | — | — |
 | 17 | 02040200001 | Thermostat | [ver foto](https://drive.google.com/file/d/1gahrnjs8dlRb8lcSfeoky7h1mwUjBsg0/view) | [ver foto](https://drive.google.com/file/d/1LhfI1Q_mcj-WEFlBKFCjHDNl-TwoqOmX/view) |
 | 18 | 0201010066611 | Front Panel | — | — |
-| — | 02040400027 | Sensor de temperatura (número adicional del Flux Rojo, confirmado por Ernesto el 2026-12-01; en el catálogo interno aparece mal capturado como «Flux 6 Blanco») | — | — |
 | — | 02630000145 | Convertidor Tipo C (sirve para Flux Blanco y Rojo; confirmado por Ernesto el 2026-12-01) | — | — |
 | — | 02630000149 | Entrada de alimentación Tipo C (sirve para Flux Blanco y Rojo; confirmado por Ernesto el 2026-12-01) | — | — |
 
