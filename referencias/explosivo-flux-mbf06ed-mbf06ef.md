@@ -5,6 +5,8 @@ Fuente: diagrama explosivo oficial Mirage (PDF). La columna «En la base» cruza
 - **Válvula de control a gas (GLP) del MBF06ED: 02090300541** (así viene en este diagrama). Siempre que se pida la válvula del MBF06ED se da este número; la **02090300393** corresponde al MBF06ZB (Rojo). La 541 no está en el catálogo de refacciones, pero su foto sí está registrada en la base de refacciones.
 - La tabla del documento **no trae fila para la posición 15**; en el dibujo, el 15 señala el «Solar Sensor».
 - El **TERMOSTATO (posición 20) es el 02040200001**, el mismo del Flux Rojo y del Turbo Flux MBF16AF.
+- **Sistema de ignición de pulso del Flux Blanco 6 L: 02040100189** (no viene en este diagrama; número confirmado por Ernesto el 2026-12-01 desde el catálogo interno).
+- **Alimentación Tipo C (aplica a Flux Blanco y Rojo): convertidor 02630000145 y entrada de alimentación 02630000149** (confirmado por Ernesto el 2026-12-01; no vienen en este diagrama).
 
 | No. | Descripción | No. Parte | En la base de refacciones |
 |---|---|---|---|

@@ -1095,7 +1095,7 @@ Base de refacciones de línea blanca (organización LB) de Ernesto, actualizada 
 | 33 | 312031000006 | Q/WT033 | — | — |
 | 34 | 312031000006 | Q/WT046B | — | — |
 
-## FLUX SERIES (23 registros)
+## FLUX SERIES (29 registros)
 
 ### MBF06ZB
 
@@ -1119,6 +1119,9 @@ Base de refacciones de línea blanca (organización LB) de Ernesto, actualizada 
 | 16 | 0211010000208 | Exhaust Gas Collector | — | — |
 | 17 | 02040200001 | Thermostat | [ver foto](https://drive.google.com/file/d/1gahrnjs8dlRb8lcSfeoky7h1mwUjBsg0/view) | [ver foto](https://drive.google.com/file/d/1LhfI1Q_mcj-WEFlBKFCjHDNl-TwoqOmX/view) |
 | 18 | 0201010066611 | Front Panel | — | — |
+| — | 02040400027 | Sensor de temperatura (número adicional del Flux Rojo, confirmado por Ernesto el 2026-12-01; en el catálogo interno aparece mal capturado como «Flux 6 Blanco») | — | — |
+| — | 02630000145 | Convertidor Tipo C (sirve para Flux Blanco y Rojo; confirmado por Ernesto el 2026-12-01) | — | — |
+| — | 02630000149 | Entrada de alimentación Tipo C (sirve para Flux Blanco y Rojo; confirmado por Ernesto el 2026-12-01) | — | — |
 
 ### MBF06ZC
 
@@ -1129,6 +1132,16 @@ Base de refacciones de línea blanca (organización LB) de Ernesto, actualizada 
 | 3 | 02040400002 | Sensor Pin | [ver foto](https://drive.google.com/file/d/1NnE6LgqqmCUtrNv42SOWa7feXX2290CH/view) | [ver foto](https://drive.google.com/file/d/1spcgANRyLjCiNHe-LLph3hLEwNFn4DzI/view) |
 | 4 | 02040600092 | LCD display | [ver foto](https://drive.google.com/file/d/1OrC9dm6js4mmA4DQ3dKFW368pQRX91P6/view) | [ver foto](https://drive.google.com/file/d/1QjkhwEwJ8dHIeiQIXEcj73xahsL2cqu3/view) |
 | 5 | 02020100046 | Gas/Water Adjusting Knob | [ver foto](https://drive.google.com/file/d/1giT-a79w1RorD2vSTsC36UQJKMC8WjjU/view) | [ver foto](https://drive.google.com/file/d/1qhghc7te2eepy8GBsYgT0pk9yfRPVLea/view) |
+
+### MBF06ED
+
+Números confirmados por Ernesto (2026-12-01) desde el catálogo interno; no provienen del diagrama explosivo ni traen foto registrada.
+
+| EX_ID | Número de parte | Refacción | Foto 1 | Foto 2 |
+|---|---|---|---|---|
+| — | 02040100189 | Sistema de ignición de pulso Flux 6 L Blanco (MBF06ED/MBF06EF) | — | — |
+| — | 02630000145 | Convertidor Tipo C (sirve para Flux Blanco y Rojo) | — | — |
+| — | 02630000149 | Entrada de alimentación Tipo C (sirve para Flux Blanco y Rojo) | — | — |
 
 ## TURBO FLUX (22 registros)
 
