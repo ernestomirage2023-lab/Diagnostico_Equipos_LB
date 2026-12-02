@@ -24,8 +24,8 @@ El diagrama del documento ubica en la tarjeta electrónica las conexiones de los
 ## Valores que trae el diagrama
 
 - **Alimentación de la tarjeta: 120 V CA.**
-- **Termistor de entrada de agua: 10 kΩ.**
-- **Termistor de salida de agua: 10 kΩ.** (Consistentes con los boletines E0 y E4 del Turbo Flux MBF16AF, que marcan NTC de 10 kΩ a 25 °C.)
+- **Termistor de entrada de agua: 10 kΩ** (según el documento de la tarjeta).
+- **Termistor de salida de agua: 10 kΩ** según el documento de la tarjeta; **sin embargo, la medición de campo de Ernesto (2026-12-02) del sensor de salida dio 47.05 kΩ a temperatura ambiente, y su Boletín del código E0 establece la calibración del sensor NTC en 47 kΩ a 25 °C**. Ante la discrepancia, manda la medición de campo de Ernesto.
 - **Capacitor del motor extractor: 1.5 µF.**
 
 El documento **no** muestra numeración de terminales, pinout completo, voltajes de salida ni tablas de medición. Esos datos deben confirmarse en la documentación técnica del modelo; **no deben deducirse únicamente por el color de los cables**.
@@ -60,6 +60,8 @@ Ernesto compartió el **manual del usuario** del Turbo Flux 11 L Gris (MBF12AG /
 | E8 | Fuga en la válvula de gas. | Revisar la válvula de gas. |
 | E9 | Falla en encendido de la flama. | Revisar el sistema de encendido. |
 | En | Protección del temporizador de funcionamiento de 40 minutos. | Cerrar el grifo para cortar el flujo de agua y, después de unos segundos, abrir la llave nuevamente para reiniciar la protección. |
+
+**Boletín de Ernesto — Código E0 (2026-12-02):** `Boletin_Boiler_MBF12AH_MBF12AG_Codigo_E0.pdf`, en Drive, carpeta Boiler MBF12AG-AH: https://drive.google.com/file/d/1o3eid74cARfkC6Ei6wNc9LPrkJsfqZmv/view?usp=drivesdk — sensor de temperatura (NTC) del agua de salida: ubicación del conector del arnés, revisión del estado físico y de la conexión (falsos contactos, sulfatación), extracción y medición de resistencia en kΩ contra tabla (47 kΩ a 25 °C); revisar encapsulado, limpieza de la superficie de contacto térmico y ausencia de sarro. Método: revisión de componente, 10 minutos.
 
 ⚠️ Estos códigos son **del Turbo Flux Gris (MBF12AG/AH)** según su manual; **no** son los mismos significados que los del Turbo Flux MBF16AF (donde, por ejemplo, E2 es fuga en la cámara de combustión). No mezclar las tablas entre modelos.
 
