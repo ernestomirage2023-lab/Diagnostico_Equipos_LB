@@ -518,6 +518,8 @@ Base de refacciones de línea blanca (organización LB) de Ernesto, actualizada 
 
 ## XWAVE (97 registros)
 
+> **Nota (Ernesto, 2026-12-02):** el temporizador de secado **17438000005323** también se toma para la **LMS016M** (compartido con la LMS013M; en la LMS013L sustituye al 17438000007382). El explosivo de la LMS016M marca el 17438000005309 (sustituido por el 17438000016248), pero por decisión de Ernesto el 05323 es el que se toma para la 13 y la 16. La LMS022M lleva el 17438000016229.
+
 ### MWD020E
 
 | EX_ID | Número de parte | Refacción | Foto 1 | Foto 2 |
@@ -1119,8 +1121,8 @@ Base de refacciones de línea blanca (organización LB) de Ernesto, actualizada 
 | 16 | 0211010000208 | Exhaust Gas Collector | — | — |
 | 17 | 02040200001 | Thermostat | [ver foto](https://drive.google.com/file/d/1gahrnjs8dlRb8lcSfeoky7h1mwUjBsg0/view) | [ver foto](https://drive.google.com/file/d/1LhfI1Q_mcj-WEFlBKFCjHDNl-TwoqOmX/view) |
 | 18 | 0201010066611 | Front Panel | — | — |
-| — | 02630000145 | Convertidor Tipo C (sirve para Flux Blanco y Rojo; confirmado por Ernesto el 2026-12-01) | — | — |
-| — | 02630000149 | Entrada de alimentación Tipo C (sirve para Flux Blanco y Rojo; confirmado por Ernesto el 2026-12-01) | — | — |
+| — | 02630000145 | Convertidor Tipo C (sirve para Flux Blanco y Rojo; confirmado por Ernesto el 2026-12-01) — alimentación 5 V por USB-C en vez de baterías, configuración con relevador; el módulo soporta hasta 5 V | — | — |
+| — | 02630000149 | Entrada de alimentación Tipo C (sirve para Flux Blanco y Rojo; confirmado por Ernesto el 2026-12-01) — conector de la alimentación 5 V por USB-C en vez de baterías | — | — |
 
 ### MBF06ZC
 
@@ -1139,8 +1141,8 @@ Números confirmados por Ernesto (2026-12-01) desde el catálogo interno; no pro
 | EX_ID | Número de parte | Refacción | Foto 1 | Foto 2 |
 |---|---|---|---|---|
 | — | 02040100189 | Sistema de ignición de pulso Flux 6 L Blanco (MBF06ED/MBF06EF) | — | — |
-| — | 02630000145 | Convertidor Tipo C (sirve para Flux Blanco y Rojo) | — | — |
-| — | 02630000149 | Entrada de alimentación Tipo C (sirve para Flux Blanco y Rojo) | — | — |
+| — | 02630000145 | Convertidor Tipo C (sirve para Flux Blanco y Rojo) — alimentación 5 V por USB-C en vez de baterías, configuración con relevador; el módulo soporta hasta 5 V | — | — |
+| — | 02630000149 | Entrada de alimentación Tipo C (sirve para Flux Blanco y Rojo) — conector de la alimentación 5 V por USB-C en vez de baterías | — | — |
 
 ## TURBO FLUX (22 registros)
 
