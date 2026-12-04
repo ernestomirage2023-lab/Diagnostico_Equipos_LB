@@ -68,7 +68,7 @@ Cuando Ernesto pida un código por voz, pedirle que elija por la revisión que v
 - **E1 — Voltaje** (10 min): medir voltaje de entrada 120 V AC y a la entrada del transformador 12 V AC.
 - **E3 — Cables** (5 min): cable de chispa etiqueta roja, sensor de flama etiqueta azul; recortar puntas para mejorar contacto.
 - **E3 — Limpieza** (10 min): limpiar sensor de flama y emisor de chispa; se usa lija al agua 500.
-- **E3 — Válvula** (5 min): medir alimentación de válvula principal, 40 V AC; impedancia 80 Ω.
+- **E3 — Válvula** (5 min): medir alimentación de válvula principal: 20 V AC / 12 V DC; impedancia 80 Ω.
 - **E6 — Motor** (10 min): revisar motor y capacitor; voltajes 120 / 40 V, impedancias 218 / 67 / 151 Ω, capacitor 2.5 µF.
 - **E6 — Vacío** (5 min): revisar sensor de vacío y manguera de succión; probar continuidad con una pequeña succión por la manguera.
 
