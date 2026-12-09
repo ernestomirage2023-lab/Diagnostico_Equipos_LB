@@ -1144,7 +1144,7 @@ Números confirmados por Ernesto (2026-12-01) desde el catálogo interno; no pro
 | — | 02630000145 | Convertidor Tipo C (sirve para Flux Blanco y Rojo) — alimentación 5 V por USB-C en vez de baterías, configuración con relevador; el módulo soporta hasta 5 V | — | — |
 | — | 02630000149 | Entrada de alimentación Tipo C (sirve para Flux Blanco y Rojo) — conector de la alimentación 5 V por USB-C en vez de baterías | — | — |
 
-## TURBO FLUX (22 registros)
+## TURBO FLUX (42 registros)
 
 ### MBF16AF
 
@@ -1172,6 +1172,40 @@ Números confirmados por Ernesto (2026-12-01) desde el catálogo interno; no pro
 | 20 | 02040400081 | AIR PRESSURE SWITCH | — | — |
 | 21 | 02010300037 | CONTROLLER HEAT INSULATION SHEET | — | — |
 | 22 | 02040300077 | FAN | — | — |
+
+### MBF12AG
+
+Números registrados por Ernesto el 2026-12-09 desde su lista de Oracle para el Turbo Flux Gris (MBF12AG/MBF12AH); sin foto registrada salvo las piezas compartidas con otros modelos.
+
+| EX_ID | Número de parte | Refacción | Foto 1 | Foto 2 |
+|---|---|---|---|---|
+| 2 | 02040100409 | MAIN BOARD | — | — |
+| 3 | 02040200001 | THERMOSTAT | [ver foto](https://drive.google.com/file/d/1gahrnjs8dlRb8lcSfeoky7h1mwUjBsg0/view) | [ver foto](https://drive.google.com/file/d/1LhfI1Q_mcj-WEFlBKFCjHDNl-TwoqOmX/view) |
+| 4 | 02630000156 | FAN MOTOR | — | — |
+| 7 | 02040400099 | OUTPUT WATER TEMPERATURE SENSOR | — | — |
+| 9 | 02040400015 | IGNITION PIN | [ver foto](https://drive.google.com/file/d/1HnT67ojPOXXV7AAgFQ2WBPlxOHNpe2L8/view) | [ver foto](https://drive.google.com/file/d/1iaNiux8Y_jwKKLIjg_kGUbn6aGRPhvzH/view) |
+| 10 | 02040400008 | SENSOR PIN | [ver foto](https://drive.google.com/file/d/14uPtPZS3ciwY_vN64VhZR-ro96UnYDWu/view) | [ver foto](https://drive.google.com/file/d/1-kLl-TcoEPPHm-QBUyODuBKuTUV1-aGX/view) |
+| 12 | 02680000049 | GAS PROPORTIONAL VALVE | — | — |
+| 19 | 02040400095 | WATER FLOW SENSOR | — | — |
+| 35 | 02710000062 | GLASS PANEL | — | — |
+| 40 | 02630000180 | DISPLAY BOARD | — | — |
+
+### MBF12AH
+
+Números registrados por Ernesto el 2026-12-09 desde su lista de Oracle para el Turbo Flux Gris (MBF12AG/MBF12AH); sin foto registrada salvo las piezas compartidas con otros modelos.
+
+| EX_ID | Número de parte | Refacción | Foto 1 | Foto 2 |
+|---|---|---|---|---|
+| 2 | 02040100409 | MAIN BOARD | — | — |
+| 3 | 02040200001 | THERMOSTAT | [ver foto](https://drive.google.com/file/d/1gahrnjs8dlRb8lcSfeoky7h1mwUjBsg0/view) | [ver foto](https://drive.google.com/file/d/1LhfI1Q_mcj-WEFlBKFCjHDNl-TwoqOmX/view) |
+| 4 | 02630000156 | FAN MOTOR | — | — |
+| 7 | 02040400099 | OUTPUT WATER TEMPERATURE SENSOR | — | — |
+| 9 | 02040400015 | IGNITION PIN | [ver foto](https://drive.google.com/file/d/1HnT67ojPOXXV7AAgFQ2WBPlxOHNpe2L8/view) | [ver foto](https://drive.google.com/file/d/1iaNiux8Y_jwKKLIjg_kGUbn6aGRPhvzH/view) |
+| 10 | 02040400008 | SENSOR PIN | [ver foto](https://drive.google.com/file/d/14uPtPZS3ciwY_vN64VhZR-ro96UnYDWu/view) | [ver foto](https://drive.google.com/file/d/1-kLl-TcoEPPHm-QBUyODuBKuTUV1-aGX/view) |
+| 12 | 02680000049 | GAS PROPORTIONAL VALVE | — | — |
+| 19 | 02040400095 | WATER FLOW SENSOR | — | — |
+| 35 | 02710000062 | GLASS PANEL | — | — |
+| 40 | 02630000180 | DISPLAY BOARD | — | — |
 
 ## EFLUX (21 registros)
 
