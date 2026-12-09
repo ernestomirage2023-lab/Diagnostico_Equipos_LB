@@ -86,6 +86,8 @@ Lista de Oracle que Ernesto compartió para el Turbo Flux Gris; también quedó 
 
 Sin foto registrada de estas piezas para el Gris, salvo las compartidas (termostato, pin de encendido y sensor de flama, con foto en la base por el MBF16AF y los Flux Rojo).
 
+**Diagrama explosivo del MBF12AG/MBF12AH:** Ernesto compartió el despiece el 2026-12-09 y Poly elaboró el PDF `Explosivo_Turbo_Flux_MBF12AG_MBF12AH.pdf` (diagrama con posiciones numeradas + tabla de las 10 refacciones identificadas), en Drive, carpeta Boiler MBF12AG-AH: https://drive.google.com/file/d/1rhUkGipVzNe9fWFTP4Piv0xz5KvT6dMC/view?usp=drivesdk (ver también `referencias/indice-drive.md`).
+
 ## Seguridad (del documento)
 
 - El equipo combina electricidad y gas. Antes de desconectar conectores o medir continuidad/resistencia, interrumpir la alimentación eléctrica y cerrar el suministro de gas cuando corresponda.
