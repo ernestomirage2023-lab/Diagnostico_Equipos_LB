@@ -354,7 +354,7 @@ La prioridad siempre será:
 ## Diagramas explosivos — listados de piezas por modelo
 
 - Cuando se necesite identificar una pieza de un modelo (su **posición en el diagrama** y su **número de parte oficial**), lee el listado de su diagrama explosivo. Cada listado cruza el número contra la base de refacciones: dice si el número está en la base de refacciones y si tiene foto.
-- **Boilers de gas:** `referencias/explosivo-flux-mbf06zb-mbf06zc.md`, `referencias/explosivo-flux-mbf06ed-mbf06ef.md`, `referencias/explosivo-flux-mbf10bb-mbf10bc.md`, `referencias/explosivo-flux-mbf10nb-mbf10nc.md`, `referencias/explosivo-turbo-flux-mbf16af.md`.
+- **Boilers de gas:** `referencias/explosivo-flux-mbf06zb-mbf06zc.md`, `referencias/explosivo-flux-mbf06ed-mbf06ef.md`, `referencias/explosivo-flux-mbf10bb-mbf10bc.md`, `referencias/explosivo-flux-mbf10nb-mbf10nc.md`, `referencias/explosivo-turbo-flux-mbf16af.md`, `referencias/explosivo-turbo-flux-mbf12ag-mbf12ah.md`.
 - **Boilers eléctricos:** `referencias/explosivo-flux-electric-mbe040b.md`, `referencias/explosivo-flux-electric-mbe081g.md`.
 - **Campanas Velox:** `referencias/explosivo-campana-velox-mcv60us-mcv90us.md`, `referencias/explosivo-campana-velox-mcv60ws-mcv90ws.md`.
 - **Congeladores:** `referencias/explosivo-congelador-mcp10hb.md`, `referencias/explosivo-congelador-mcp15hb.md`, `referencias/explosivo-congelador-mcp20hb.md`, `referencias/explosivo-congelador-mcp25hb.md`, `referencias/explosivo-congelador-mcp30hb.md`.
