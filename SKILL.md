@@ -456,3 +456,11 @@ La prioridad siempre será:
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
 - If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+
+## Números de parte con foto de Drive (regla de Ernesto, 2026-12-18)
+
+- Cuando se entregue un número de parte, revisar primero el Drive de Ernesto buscando ese número: si existe foto de la pieza, compartir el link de la foto dentro del número de parte.
+- No usar ** para negritas en los números de parte; el número va solo, con el link dentro si hay foto.
+- Si no hay foto en Drive, entregar el número solo y decir que no hay foto.
+- Formato de información de equipo: modelo, explicación, si tiene códigos de error, boletines y videos, en estructura para técnicos, y preguntar si requiere un diagnóstico.
+
