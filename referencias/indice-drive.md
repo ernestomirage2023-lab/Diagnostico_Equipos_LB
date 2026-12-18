@@ -648,3 +648,5 @@ Formatos de diagnóstico de CSAM (órdenes de servicio: puntos de revisión por 
 - Quemador completo boiler blanco 02070100495 fotos: 1 https://drive.google.com/file/d/1Xj34nTdAw0n2L1IEKmP6McdhR5RztGCQ/view?usp=drivesdk 2 https://drive.google.com/file/d/1SRarXuTE4fQ0ELE6yVszq2SIdHYlJs4O/view?usp=drivesdk 3 https://drive.google.com/file/d/1O-_ZGX8GNMDw1PTRHSbwHEa1w99x8tV6/view?usp=drivesdk 4 https://drive.google.com/file/d/1LoEtoRCVfz5lDK2nT2FU3HkHpXivOErb/view?usp=drivesdk 5 https://drive.google.com/file/d/1nsD8dafGNIMhaHIE4cfBwUQhIn0oaFqP/view?usp=drivesdk 6 https://drive.google.com/file/d/1cJJ867kw6bkwK2rw2zn7kRv9lDRgfksN/view?usp=drivesdk
 - Flauta quemador foto oficial boiler blanco: https://drive.google.com/file/d/1Cc0CUT72F1Vwh4OBBIJv0_cyG-RAz0PR/view?usp=drivesdk
 - Falla cedazo tapado boiler blanco y rojo ejemplo: https://drive.google.com/file/d/1d3eHzz7XThzDirfw7ThTu8LSvo1B83q5/view?usp=drivesdk
+- Interactivos Boiler Flux teardown: https://ernestomirage2023-lab.github.io/Interactivos/Boiler%20Flux/teardown/
+- Interactivos Boiler Flux cutaway: https://ernestomirage2023-lab.github.io/Interactivos/Boiler%20Flux/cutaway/
