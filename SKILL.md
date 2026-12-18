@@ -463,4 +463,4 @@ La prioridad siempre será:
 - No usar ** para negritas en los números de parte; el número va solo, con el link dentro si hay foto.
 - Si no hay foto en Drive, entregar el número solo y decir que no hay foto.
 - Formato de información de equipo: modelo, explicación, si tiene códigos de error, boletines y videos, en estructura para técnicos, y preguntar si requiere un diagnóstico.
-
+- REGLA OBLIGATORIA: primero revisar el Drive buscando el número de parte antes de decir que no hay foto. Nunca responder de memoria que no hay foto sin haber buscado en Drive.
