@@ -644,3 +644,4 @@ Formatos de diagnóstico de CSAM (órdenes de servicio: puntos de revisión por 
 - MWD020NC10.jpg — 0.1 MB — https://drive.google.com/file/d/1B86b1hDoPROrik4GvXFEAGaIR7xBjL2m/view
 - MWD020NC15.jpg — 0.1 MB — https://drive.google.com/file/d/1YVjHPzKDJzLVAI5HpEtFMUOI3Oc29woh/view
 - MWD020NC17.jpg — 0.1 MB — https://drive.google.com/file/d/1tGQq0fspmSGrCLIVXs4BHMzSGfPSU1I3/view
+- Manometro para medir presion de gas de los boiler LP y Natural: https://drive.google.com/file/d/17iWu4qOg-_vNARXOVulLecdqF7HdPhSD/view?usp=drivesdk (carpeta Boiler de paso)
