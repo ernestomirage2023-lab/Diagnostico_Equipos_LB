@@ -464,3 +464,12 @@ La prioridad siempre será:
 - Si no hay foto en Drive, entregar el número solo y decir que no hay foto.
 - Formato de información de equipo: modelo, explicación, si tiene códigos de error, boletines y videos, en estructura para técnicos, y preguntar si requiere un diagnóstico.
 - REGLA OBLIGATORIA: primero revisar el Drive buscando el número de parte antes de decir que no hay foto. Nunca responder de memoria que no hay foto sin haber buscado en Drive.
+
+## Modelos Flux rojo y blanco (Ernesto, 2026-12-18)
+- Rojo 6 litros: MBF06ZB Gas LP / MBF06ZC Gas natural.
+- Rojo 10 litros: MBF10BB / MBF10BC.
+- Rojo 16 litros: MBF16NB / MBF16NC.
+- Blanco 6 litros sin pantalla: MBF06ED / MBF06EF.
+- Turbo Flux 16 litros: MBF16AF / MBF16AG.
+- Con el modelo, buscar su diagrama explosivo en Drive, leer los numeros de parte y revisar foto por foto antes de entregarlos.
+
