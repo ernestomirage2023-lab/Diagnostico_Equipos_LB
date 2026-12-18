@@ -645,3 +645,5 @@ Formatos de diagnóstico de CSAM (órdenes de servicio: puntos de revisión por 
 - MWD020NC15.jpg — 0.1 MB — https://drive.google.com/file/d/1YVjHPzKDJzLVAI5HpEtFMUOI3Oc29woh/view
 - MWD020NC17.jpg — 0.1 MB — https://drive.google.com/file/d/1tGQq0fspmSGrCLIVXs4BHMzSGfPSU1I3/view
 - Manometro para medir presion de gas de los boiler LP y Natural: https://drive.google.com/file/d/17iWu4qOg-_vNARXOVulLecdqF7HdPhSD/view?usp=drivesdk (carpeta Boiler de paso)
+- Quemador completo boiler blanco 02070100495 fotos: 1 https://drive.google.com/file/d/1Xj34nTdAw0n2L1IEKmP6McdhR5RztGCQ/view?usp=drivesdk 2 https://drive.google.com/file/d/1SRarXuTE4fQ0ELE6yVszq2SIdHYlJs4O/view?usp=drivesdk 3 https://drive.google.com/file/d/1O-_ZGX8GNMDw1PTRHSbwHEa1w99x8tV6/view?usp=drivesdk 4 https://drive.google.com/file/d/1LoEtoRCVfz5lDK2nT2FU3HkHpXivOErb/view?usp=drivesdk 5 https://drive.google.com/file/d/1nsD8dafGNIMhaHIE4cfBwUQhIn0oaFqP/view?usp=drivesdk 6 https://drive.google.com/file/d/1cJJ867kw6bkwK2rw2zn7kRv9lDRgfksN/view?usp=drivesdk
+- Flauta quemador foto oficial boiler blanco: https://drive.google.com/file/d/1Cc0CUT72F1Vwh4OBBIJv0_cyG-RAz0PR/view?usp=drivesdk
