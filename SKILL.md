@@ -478,3 +478,4 @@ La prioridad siempre será:
 - Cuando un tecnico pida informacion de un equipo que tenga teardown/cutaway en Drive, proponer la practica interactiva ademas del diagnostico.
 - Fisica boiler blanco: 5.5 L/min, delta T 25 C al 100%, ahorro 50% / normal 100%, flujo mayor baja temperatura, presion de gas regula temperatura.
 - Quemador boiler blanco es completo 02070100495 (4 flautas), no una flauta sola. Foto oficial Flauta quemador en carpeta Boiler MBF06ED.
+- Falla cedazo tapado en boiler blanco y rojo: revisar/limpiar cedazo de entrada, ejemplo foto en Drive carpeta Boiler MBF06ED.
