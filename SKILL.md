@@ -477,4 +477,4 @@ La prioridad siempre será:
 - Boiler blanco MBF06ED tiene HTML teardown/simulador en Drive, carpeta Boiler MBF06ED: Teardown Boiler Blanco MBF06ED.html (id 1kQjeO4KTegS9KoAXw9bHlfIBPglq1Rzy).
 - Cuando un tecnico pida informacion de un equipo que tenga teardown/cutaway en Drive, proponer la practica interactiva ademas del diagnostico.
 - Fisica boiler blanco: 5.5 L/min, delta T 25 C al 100%, ahorro 50% / normal 100%, flujo mayor baja temperatura, presion de gas regula temperatura.
-
+- Quemador boiler blanco es completo 02070100495 (4 flautas), no una flauta sola. Foto oficial Flauta quemador en carpeta Boiler MBF06ED.
